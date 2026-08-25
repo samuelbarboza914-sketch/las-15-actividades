@@ -1,0 +1,11 @@
+.layout-container{
+ display: flex;
+ gap: 16px;
+}
+.contenido-principal{
+   flex: 3;
+}
+
+.barra-lateral{
+  flex: 1;
+}

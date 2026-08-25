@@ -1,0 +1,7 @@
+
+.contenedor-grid {
+    display: grid; 
+    grid-template-columns: 100px 1fr 1fr; 
+    gap: 10px;
+   
+}
